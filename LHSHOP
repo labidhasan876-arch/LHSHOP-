@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crunchyroll Premium - LHSHOP BD</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+      :root {
+        --bg: #070d17;
+        --cr-orange: #f47521;
+        --radius: 20px;
+      }
+
+      * { margin:0; padding:0; box-sizing:border-box; }
+      
+      body { 
+        font-family: 'DM Sans', sans-serif; 
+        background: var(--bg); 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container { 
+        width: 100%; 
+        max-width: 350px; 
+        text-align: center; 
+      }
+
+      /* Logo Styling */
+      .brand-image {
+        width: 100%;
+        border-radius: var(--radius);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        margin-bottom: 25px;
+        display: block;
+      }
+
+      /* Button Styling */
+      .btn-order { 
+        display: block;
+        background: var(--cr-orange); 
+        color: #fff; 
+        text-decoration: none; 
+        padding: 18px; 
+        border-radius: 15px; 
+        font-weight: 700; 
+        font-size: 18px;
+        letter-spacing: 0.5px;
+        transition: transform 0.2s, background 0.2s;
+        box-shadow: 0 4px 15px rgba(244, 117, 33, 0.3);
+      }
+
+      .btn-order:hover { 
+        transform: translateY(-3px);
+        background: #ff8533; 
+      }
+
+      .btn-order:active {
+        transform: translateY(0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="./assets/brand/cr_offer_550.jpg" alt="Crunchyroll Premium" class="brand-image">
+
+        <a href="https://wa.me/8801881738485" class="btn-order">Order Now (WhatsApp)</a>
+    </div>
+
+</body>
+</html>
